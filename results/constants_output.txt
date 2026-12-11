@@ -1,0 +1,34 @@
+Three-dimensional Blaschke-Lebesgue problem, width w = 1
+======================================================================================
+Ball of diameter 1, pi/6                             0.523598775598298873077107230547
+Rotated Reuleaux triangle, pi(2/3 - pi/6)            0.44946103554496905583601375554
+Reuleaux tetrahedron (not of constant width)         0.422157733115826627023365916624
+Meissner tetrahedra V_M (conjectured minimum)        0.419860045965080223342130000968
+  two printed forms of V_M differ by                 1.15e-41
+
+Lower bounds on m3 (each line: bound, share of V_M, remaining gap V_M - bound)
+  Chakerian 1966, (pi/3)(3 sqrt(6) - 7)              0.36491612259500035     86.9138 %   0.0549439
+  Nishioka 2026, 4 pi / 33                           0.380799109526035544    90.6967 %   0.0390609
+  Hyra 2026 analytic, (533032/4143735) pi            0.404120778796972941    96.2513 %   0.0157393
+  Hyra 2026 certified, (130838246407123/10^15) pi    0.411040473721188777    97.8994 %   0.00881957
+  Jiang 2026, 1651/4000                              0.41275                 98.3066 %   0.00711005
+  lowrank 2026 (Lean 4), 259/625                     0.4144                  98.6996 %   0.00546005
+
+Bracket as of 11 December 2026
+  0.4144 < m3 <= 0.41986004596508
+  width of the bracket: 0.00546005 (1.3 % of V_M)
+
+Blaschke's identity for constant width 1:  2 V = S - 2 pi / 3
+  surface area of the Meissner tetrahedra            2.93411519432335593899268892412
+  closed form pi (2 - (sqrt(3)/2) arccos(1/3))       2.93411519432335593899268892412
+
+Metrology reading: material that a part of constant two-point size 1 can lack
+  (relative to the round part of the same size)
+  plane (theorem):   1 - A_Reuleaux / A_disk      = 10.2658 %
+  space (conjecture): 1 - V_M / V_ball             = 19.8126 %
+  space (proved ceiling from Chakerian 1966              ) <= 30.3062 %
+  space (proved ceiling from Nishioka 2026               ) <= 27.2727 %
+  space (proved ceiling from Hyra 2026 analytic          ) <= 22.8186 %
+  space (proved ceiling from Hyra 2026 certified         ) <= 21.4971 %
+  space (proved ceiling from Jiang 2026                  ) <= 21.1706 %
+  space (proved ceiling from lowrank 2026 (Lean 4)       ) <= 20.8554 %

@@ -1,0 +1,22 @@
+Reference volumes
+  Reuleaux tetrahedron  0.422157733116
+  Meissner tetrahedra   0.419860045965
+
+Reuleaux tetrahedron (no kept-edge balls)
+  grid  300 x  600: volume 0.422157570 (error -1.64e-07)
+  grid  600 x 1200: volume 0.422157679 (error -5.46e-08)
+  width in 300 random directions: from 1.000000000 to 1.024890691
+
+Meissner body, kept edges share vertex 0
+  grid  300 x  600: volume 0.419859983 (error -6.28e-08)
+  grid  600 x 1200: volume 0.419860022 (error -2.43e-08)
+  width in 300 random directions: from 0.999999990 to 1.000000000
+
+Meissner body, kept edges form triangle 1-2-3
+  grid  300 x  600: volume 0.419859983 (error -6.28e-08)
+  grid  600 x 1200: volume 0.419860022 (error -2.43e-08)
+  width in 300 random directions: from 0.999999990 to 1.000000000
+
+Largest volume error on the fine grid: 5.46e-08
+Largest deviation of a Meissner width from 1 on the fine grid: 1.00e-08
+PASS: both Meissner bodies have constant width 1 and volume V_M to the stated accuracy.
